@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1B3A6B&height=120&section=header&text=Yash%20Phadtare&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20SQL%20%7C%20ETL%20Pipelines&descAlignY=60&descColor=9FE1CB" width="100%"/>
 
 </div>
